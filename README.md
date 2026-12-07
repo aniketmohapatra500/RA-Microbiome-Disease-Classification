@@ -61,6 +61,30 @@ The baseline Random Forest classifier achieved the highest test accuracy of 90.9
 
 The notebook also evaluates precision, recall, F1-score, confusion matrices, and feature importance.
 
+
+### Model Performance Visualisations
+
+**1. Classification Model Performance Comparison**
+
+![Model Performance Comparison](model_performance_comparison.png)
+
+**2. Baseline Random Forest Confusion Matrix**
+
+![Random Forest Confusion Matrix](random_forest_confusion_matrix.png)
+
+**3. Top 15 Microbial Features**
+
+![Top 15 Microbial Features](top_15_microbial_features.png)
+
+**4. Comparison of Classification Performance Metrics**
+
+![Performance Metrics Comparison](performance_metrics_comparison.png)
+
+**5. Detailed Model Performance Table**
+
+![Model Performance Table](model_performance_table.png)
+
+
 ## Tools and Technologies
 
 - Python
