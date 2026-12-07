@@ -90,6 +90,19 @@ The notebook also evaluates precision, recall, F1-score, confusion matrices, and
 - Exploration of additional machine-learning and feature-selection approaches.
 - Further evaluation of model generalisability.
 
+## Data Source and Processing
+
+The microbiome dataset used in this project was obtained from the NCBI BioProject database.
+
+The sample metadata was processed using the BV-BRC (Bacterial and Viral Bioinformatics Resource Center) platform to obtain microbial abundance information.
+
+The samples were categorised into two groups:
+
+- **Case:** Individuals with Rheumatoid Arthritis (RA)
+- **Control:** Healthy individuals
+
+The resulting microbial abundance dataset was used for subsequent preprocessing, exploratory analysis, and machine-learning-based classification.
+
 ## Disclaimer
 
 This project was conducted as an academic machine-learning mini-project. The findings are exploratory and are not intended for clinical diagnosis or medical decision-making.
